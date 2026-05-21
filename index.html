@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Premium Web Agency Poster</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#050816;
+    overflow:hidden;
+}
+
+.poster{
+    width:420px;
+    height:740px;
+    border-radius:35px;
+    position:relative;
+    overflow:hidden;
+    background:
+    radial-gradient(circle at top right,#2457ff55,transparent 30%),
+    radial-gradient(circle at bottom left,#00c3ff33,transparent 30%),
+    linear-gradient(160deg,#050816,#0c1027,#060816);
+    box-shadow:
+    0 0 50px rgba(0,119,255,.35),
+    0 0 120px rgba(0,119,255,.15);
+    padding:35px;
+}
+
+.glow{
+    position:absolute;
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:#2563ff;
+    filter:blur(120px);
+    opacity:.35;
+}
+
+.glow.one{
+    top:-80px;
+    right:-60px;
+}
+
+.glow.two{
+    bottom:-80px;
+    left:-60px;
+    background:#00d9ff;
+}
+
+.top-tag{
+    display:inline-block;
+    padding:8px 18px;
+    border:1px solid rgba(255,255,255,.15);
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    border-radius:50px;
+    color:#9fc1ff;
+    font-size:13px;
+    letter-spacing:1px;
+    margin-bottom:25px;
+}
+
+h1{
+    color:white;
+    font-size:42px;
+    line-height:1.1;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+h1 span{
+    color:#3ea6ff;
+}
+
+.desc{
+    color:#cbd5e1;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:28px;
+}
+
+.services{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:35px;
+}
+
+.service{
+    padding:12px 16px;
+    border-radius:18px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    color:white;
+    font-size:13px;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-4px);
+    background:rgba(62,166,255,.12);
+}
+
+.laptop{
+    width:100%;
+    height:220px;
+    border-radius:25px;
+    background:
+    linear-gradient(145deg,#10172f,#0d1226);
+    border:1px solid rgba(255,255,255,.08);
+    position:relative;
+    overflow:hidden;
+    margin-bottom:35px;
+    box-shadow:0 20px 40px rgba(0,0,0,.45);
+}
+
+.screen{
+    position:absolute;
+    inset:18px;
+    border-radius:18px;
+    overflow:hidden;
+    background:
+    linear-gradient(135deg,#071226,#132f63);
+}
+
+.ui-card{
+    position:absolute;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+}
+
+.card1{
+    width:120px;
+    height:70px;
+    top:25px;
+    left:20px;
+}
+
+.card2{
+    width:170px;
+    height:90px;
+    bottom:20px;
+    right:20px;
+}
+
+.line{
+    height:10px;
+    border-radius:20px;
+    background:linear-gradient(90deg,#3ea6ff,#8b5cf6);
+    margin:12px;
+}
+
+.line.small{
+    width:60%;
+}
+
+.floating{
+    position:absolute;
+    width:80px;
+    height:80px;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#3ea6ff;
+    font-size:30px;
+    animation:float 4s ease-in-out infinite;
+}
+
+.f1{
+    top:290px;
+    right:20px;
+}
+
+.f2{
+    bottom:130px;
+    left:25px;
+    animation-delay:1.5s;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+.cta{
+    position:absolute;
+    bottom:35px;
+    left:35px;
+    right:35px;
+    padding:18px;
+    text-align:center;
+    border-radius:18px;
+    background:linear-gradient(90deg,#2563ff,#00c3ff);
+    color:white;
+    font-weight:700;
+    font-size:18px;
+    letter-spacing:1px;
+    box-shadow:0 10px 35px rgba(37,99,255,.4);
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cta:hover{
+    transform:translateY(-4px) scale(1.02);
+}
+
+.blur-ring{
+    position:absolute;
+    width:500px;
+    height:500px;
+    border:1px solid rgba(255,255,255,.04);
+    border-radius:50%;
+}
+
+.r1{
+    top:-250px;
+    left:-120px;
+}
+
+.r2{
+    bottom:-300px;
+    right:-180px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+
+    <div class="blur-ring r1"></div>
+    <div class="blur-ring r2"></div>
+
+    <div class="top-tag">
+        PREMIUM WEB AGENCY
+    </div>
+
+    <h1>
+        WE BUILD <span>WEBSITES</span><br>
+        THAT LOOK EXPENSIVE
+    </h1>
+
+    <p class="desc">
+        Modern websites, AI automation, cinematic UI/UX,
+        premium branding & interactive experiences for
+        businesses and creators.
+    </p>
+
+    <div class="services">
+        <div class="service">AI Automation</div>
+        <div class="service">3D Websites</div>
+        <div class="service">E-Commerce</div>
+        <div class="service">UI/UX Design</div>
+    </div>
+
+    <div class="laptop">
+        <div class="screen">
+
+            <div class="ui-card card1">
+                <div class="line"></div>
+                <div class="line small"></div>
+            </div>
+
+            <div class="ui-card card2">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line small"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="floating f1">⚡</div>
+    <div class="floating f2">✦</div>
+
+    <div class="cta">
+        DM NOW 🚀
+    </div>
+
+</div>
+
+</body>
+</html>
